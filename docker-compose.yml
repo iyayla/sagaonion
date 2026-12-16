@@ -1,0 +1,29 @@
+services:
+  sqlserver.db.order:
+    restart: always
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver.db.order
+    user: root
+    environment:
+      SA_PASSWORD: ${SA_PASSWORD}
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver.db.order.volume:/var/opt/mssql
+  rabbitmq:
+    restart: always
+    image: rabbitmq:3.13.7-management
+    container_name: rabbitmq
+    ports:
+      - 5672:5672  
+      - 15672:15672 
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_DEFAULT_USER}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_DEFAULT_PASS}
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+
+volumes:
+  sqlserver.db.order.volume:
+  rabbitmq_data:

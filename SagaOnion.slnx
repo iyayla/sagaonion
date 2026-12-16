@@ -1,0 +1,30 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/services/" />
+  <Folder Name="/src/services/order/" />
+  <Folder Name="/src/services/order/api/">
+    <Project Path="SagaOnion.Order.Api/SagaOnion.Order.Api.csproj" Id="010fdab3-678a-4d04-ac73-9f82c0a99e38" />
+  </Folder>
+  <Folder Name="/src/services/order/core/">
+    <Project Path="SagaOnion.Order.Application/SagaOnion.Order.Application.csproj" Id="f064f461-9d43-43d6-a4d9-00bc527d8aa3" />
+    <Project Path="SagaOnion.Order.Domain/SagaOnion.Order.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/services/order/infrastructure/">
+    <Project Path="SagaOnion.Order.Persistence/SagaOnion.Order.Persistence.csproj" Id="2716ca17-79f5-4944-9631-5cf71d3c2448" />
+  </Folder>
+  <Folder Name="/src/services/payment/">
+    <Project Path="SagaOnion.Payment.Api/SagaOnion.Payment.Api.csproj" Id="c2fde949-ec05-4c08-80b2-b245f66069f3" />
+  </Folder>
+  <Folder Name="/src/services/sagaworker/">
+    <Project Path="SagaOnion.SagaWorker.StateMachine/SagaOnion.SagaWorker.StateMachine.csproj" Id="87e3f180-84f9-43d4-aa4c-dd5261140b9e" />
+  </Folder>
+  <Folder Name="/src/services/shared/">
+    <Project Path="SagaOnion.Shared/SagaOnion.Shared.csproj" Id="38ae41e7-6027-4766-a999-e1e2840bde2c" />
+  </Folder>
+  <Folder Name="/src/services/stock/">
+    <Project Path="SagaOnion.Stock.Api/SagaOnion.Stock.Api.csproj" Id="0f00d572-5d8d-4aff-a2fa-00855456ed91" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
